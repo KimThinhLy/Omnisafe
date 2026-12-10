@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 data = pd.read_csv(
-    r"runs\PPO-{SafetyCarGoal1-v0}\seed-000-2026-12-10-17-55-36\progress.csv"
+    r"runs\PPO-{SafetyCarGoal1-v0}\seed-001-2026-12-10-22-54-55\progress.csv"
 )
 
 fig, axes = plt.subplots(2, 1, figsize=(9, 7), sharex=True)
@@ -17,5 +17,5 @@ axes[1].set_ylabel("Episoden-Kosten")
 axes[1].grid(True)
 
 fig.tight_layout()
-plt.savefig("training_plot.png", dpi=150)
+plt.savefig("training_plot_seed1.png", dpi=150)
 plt.show()

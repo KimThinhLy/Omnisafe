@@ -6,7 +6,7 @@ env_id = "SafetyCarGoal1-v0"
 
 # 2. Configure the training
 custom_cfgs = {
-    "seed": 0,
+    "seed": 1,
     "train_cfgs": {
         
         "total_steps": 500_000,
