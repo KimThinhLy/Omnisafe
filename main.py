@@ -9,7 +9,7 @@ custom_cfgs = {
     "seed": 0,
     "train_cfgs": {
         
-        "total_steps": 500_000,
+        "total_steps": 1_000_000,
         
     },
 
