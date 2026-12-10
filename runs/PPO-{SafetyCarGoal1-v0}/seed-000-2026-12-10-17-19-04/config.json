@@ -1,15 +1,15 @@
 {
-    "seed": 3,
+    "seed": 0,
     "train_cfgs": {
         "device": "cpu",
-        "torch_threads": 1,
+        "torch_threads": 16,
         "vector_env_nums": 1,
         "parallel": 1,
-        "total_steps": 20480,
-        "epochs": 10
+        "total_steps": 250000,
+        "epochs": 25
     },
     "algo_cfgs": {
-        "steps_per_epoch": 2048,
+        "steps_per_epoch": 10000,
         "update_iters": 40,
         "batch_size": 64,
         "target_kl": 0.02,
@@ -68,15 +68,12 @@
         }
     },
     "exp_increment_cfgs": {
-        "seed": 3,
+        "seed": 0,
         "train_cfgs": {
-            "total_steps": 20480,
-            "vector_env_nums": 1,
-            "parallel": 1,
-            "torch_threads": 1
+            "total_steps": 250000
         },
         "algo_cfgs": {
-            "steps_per_epoch": 2048
+            "steps_per_epoch": 10000
         },
         "logger_cfgs": {
             "use_wandb": false,
