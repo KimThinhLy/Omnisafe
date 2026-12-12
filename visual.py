@@ -2,7 +2,7 @@ import os
 import re
 import omnisafe
 
-LOG_DIR = r"C:\Users\Kim Thinh Ly\Desktop\Uni\Semester_7\RL(Lab)\Omnisafe\runs\PPO-{SafetyCarGoal1-v0}\seed-003-2026-12-09-17-44-11"
+LOG_DIR = r"runs\PPOLag-{SafetyCarGoal1-v0}\seed-001-2026-12-12-16-14-49"
 
 # Find all checkpoints and sort them by epoch number
 ckpt_dir = os.path.join(LOG_DIR, "torch_save")

@@ -9,12 +9,12 @@ custom_cfgs = {
     "seed": 1,
     "train_cfgs": {
         
-        "total_steps": 500_000,
+        "total_steps": 50_000,
         
     },
 
     "algo_cfgs": {
-        "steps_per_epoch": 10_000,
+        "steps_per_epoch": 2_000,
     },
 
     "logger_cfgs": {
