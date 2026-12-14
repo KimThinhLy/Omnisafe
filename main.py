@@ -6,18 +6,12 @@ env_id = "SafetyCarGoal1-v0"
 
 # 2. Configure the training
 custom_cfgs = {
-    "seed": 3,
+    "seed": 2,
     "train_cfgs": {
-        
-        "total_steps": 500_000,
-        #"vector_env_nums": 1,
-        #"parallel": 1,
-        "torch_threads": 1,
-        
+        "total_steps": 50_000,
     },
-
     "algo_cfgs": {
-        "steps_per_epoch": 5000,
+        "steps_per_epoch": 2_000,
     },
 
     "logger_cfgs": {
