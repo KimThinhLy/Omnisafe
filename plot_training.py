@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 data = pd.read_csv(
-    r"runs\PPOLag-{SafetyCarGoal1-v0}\seed-002-2026-12-14-22-33-41\progress.csv"
+    "runs/PPOLag-{SafetyCarGoal1-v0}/seed-002-2026-12-14-22-33-41/progress.csv"
 )
 
 fig, axes = plt.subplots(3, 1, figsize=(9, 10), sharex=True)
@@ -22,5 +22,5 @@ axes[2].set_ylabel("Lagrange-Multiplier")
 axes[2].grid(True)
 
 fig.tight_layout()
-plt.savefig("training_plot.png", dpi=150)
+plt.savefig("training_plot_ppolag_seed2_50k.png", dpi=150)
 plt.show()
