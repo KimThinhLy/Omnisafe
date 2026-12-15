@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 data = pd.read_csv(
-    r"runs\PPO-{SafetyCarGoal1-v0}\seed-002-2026-12-14-22-33-41\progress.csv"
+    r"runs\PPOLag-{SafetyCarGoal1-v0}\seed-002-2026-12-14-22-33-41\progress.csv"
 )
 
 fig, axes = plt.subplots(3, 1, figsize=(9, 10), sharex=True)
