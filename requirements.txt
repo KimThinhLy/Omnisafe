@@ -1,0 +1,3 @@
+omnisafe==0.5.0
+pandas==2.0.3
+matplotlib==3.10.9
